@@ -1,0 +1,12 @@
+name = "pyqapp"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[build]
+command = "npm install && npm run build"
+
+# These are placeholder values - use wrangler secret for production
+# For local dev, create .dev.vars file with actual values
+[vars]
+# SUPABASE_URL will be set via wrangler secret
+# SUPABASE_SERVICE_ROLE_KEY will be set via wrangler secret
